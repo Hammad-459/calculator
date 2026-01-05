@@ -1,0 +1,46 @@
+#include <iostream>
+#include <math.h>
+using namespace std;
+
+int main()
+{
+    float a,b,ans;
+    int choice;
+    
+    cout  << "Enter your choice:\n 1.ADDITION\n 2.SUBTRACTION\n 3.MULTIPLICATION\n 4.DIVISION"<< endl;
+    cin >> choice;
+
+    if (choice == 1)
+    {
+        cout << "Enter the number you want to add!\n";
+        cin >> a >> b;
+        ans = a = b;
+        cout << a << " + " << b << " = " << ans;
+    }
+
+    if (choice == 2)
+    {
+        cout << "Enter the number you want to subtract!\n";
+        cin >> a >> b;
+        ans = a - b;
+        cout << a << " - " << b << " = " << ans;
+    }
+
+    if (choice == 3)
+    {
+        cout << "Enter the number you want to multiply!\n";
+        cin >> a >> b;
+        ans = a * b;
+        cout << a << " * " << b << " = " << ans;
+    }
+
+    if (choice == 4)
+    {
+        cout << "Enter the number you want to divide!\n";
+        cin >> a >> b;
+        ans = a / b;
+        cout << a << " / " << b<< " = " << ans;
+    }
+
+    return 0;
+}
