@@ -4,42 +4,90 @@ using namespace std;
 
 int main()
 {
-    float a,b,ans;
+    float a, b, ans;
     int choice;
-    
-    cout  << "Enter your choice:\n 1.ADDITION\n 2.SUBTRACTION\n 3.MULTIPLICATION\n 4.DIVISION"<< endl;
-    cin >> choice;
+    cout << "\n====Welcome to the C++ Calculator!====\n" << endl;
 
-    if (choice == 1)
+    while (true)
     {
-        cout << "Enter the number you want to add!\n";
-        cin >> a >> b;
-        ans = a = b;
-        cout << a << " + " << b << " = " << ans;
-    }
+        cout << "\nEnter your choice:\n 0.EXIT\n 1.ADDITION\n 2.SUBTRACTION\n 3.MULTIPLICATION\n 4.DIVISION\n 5.SQUAREROOT\n 6.SQUARE\n 7.LOGARITHM\n 8.FACTORIAL\n" << endl;
+        cin >> choice;
+        if (choice == 0)
+        {
+            cout << "Exiting the calculator. Goodbye!" << endl;
+            break;
+        }
+        if (choice == 1)
+        {
+            cout << "Enter the number you want to add!\n";
+            cin >> a >> b;
+            ans = a + b;
+            cout << a << " + " << b << " = " << ans;
+        }
 
-    if (choice == 2)
-    {
-        cout << "Enter the number you want to subtract!\n";
-        cin >> a >> b;
-        ans = a - b;
-        cout << a << " - " << b << " = " << ans;
-    }
+        if (choice == 2)
+        {
+            cout << "Enter the number you want to subtract!\n";
+            cin >> a >> b;
+            ans = a - b;
+            cout << a << " - " << b << " = " << ans;
+        }
 
-    if (choice == 3)
-    {
-        cout << "Enter the number you want to multiply!\n";
-        cin >> a >> b;
-        ans = a * b;
-        cout << a << " * " << b << " = " << ans;
-    }
+        if (choice == 3)
+        {
+            cout << "Enter the number you want to multiply!\n";
+            cin >> a >> b;
+            ans = a * b;
+            cout << a << " * " << b << " = " << ans;
+        }
 
-    if (choice == 4)
-    {
-        cout << "Enter the number you want to divide!\n";
-        cin >> a >> b;
-        ans = a / b;
-        cout << a << " / " << b<< " = " << ans;
+        if (choice == 4)
+        {
+            cout << "Enter the number you want to divide!\n";
+            cin >> a >> b;
+            ans = a / b;
+            cout << a << " / " << b << " = " << ans;
+        }
+
+        if (choice == 5)
+        {
+            cout << "Enter the number you want to find the square root of!\n";
+            cin >> a;
+            ans = sqrt(a);
+            cout << "Square root of " << a << " = " << ans;
+        }
+
+        if (choice == 6)
+        {
+            cout << "Enter the number you want to square!\n";
+            cin >> a;
+            ans = a * a;
+            cout << "Square of " << a << " = " << ans;
+        }
+
+        if (choice == 7)
+        {
+            cout << "Enter the number you want to find the logarithm of!\n";
+            cin >> a;
+            ans = log10(a);
+            cout << "Logarithm of " << a << " = " << ans;
+        }
+        if (choice == 8)
+        {
+            cout << "Enter the number you want to find the factorial of!\n";
+            cin >> a;
+            ans = 1;
+            for (int i = 1; i <= a; ++i)
+            {
+                ans *= i;
+            }
+            cout << "Factorial of " << a << " = " << ans;
+        }
+        else if(choice < 0 || choice>8)
+        {
+            cout << "Invalid choice! Please try again." << endl;
+        }
+
     }
 
     return 0;
